@@ -2,9 +2,11 @@
 
 A digital-first guidance repository for creating brand systems that people can recognise, understand, use and trust through different ways of perceiving and interacting.
 
-**Status:** Proposed repository architecture with substantive starter guidance. Version 0.1.0, 1 November 2026. Prepared for Double FW Ltd. The guidance has not been validated as a complete production design system.
+**Status:** Proposed repository architecture with substantive starter guidance. Version 0.1.0, 1 November 2026. Prepared for Double FW Ltd. The guidance has not been validated as a complete product or as a full organisational standard.
 
-A brand system comprises promises, signals, behaviours and the meaning people form through experience. Its accessibility depends on the relationship between these elements: distinctive typography has little value when it cannot be read, welcoming imagery fails when its meaning is unavailable, and an inclusive promise is undermined by an obstructive service.
+A brand system comprises promises, signals, behaviours and the meaning people form through experience. Its accessibility depends on the relationship between these elements: distinctive typography helps people recognise the brand, clear language supports understanding, dependable behaviour builds trust, and resilient delivery preserves the experience across different access routes.
+
+Accessible branding therefore connects the brand promise to meaningful customer experience. It should support perceivable, operable, understandable and robust outcomes while preserving the brand's underlying values, emotional resonance, cultural meaning and commercial intent.
 
 ## Start here
 
@@ -19,11 +21,11 @@ A brand system comprises promises, signals, behaviours and the meaning people fo
 | Topic | Canonical files | Main decision |
 | --- | --- | --- |
 | Foundations | `guidance/01-foundations/brand-experience.md` | What does the brand promise, and how will customers experience it? |
-| Typography | `guidance/02-typography/selection-and-expression.md`, `digital-typesetting.md`, `languages-and-scripts.md`, `evaluation.md` | How do type, setting, language and rendering work together? |
+| Typography | `guidance/02-typography/selection-and-expression.md`, `digital-typesetting.md`, `languages-and-scripts.md`, `evaluation.md` | How do type, setting, language and rendering work together without losing meaning? |
 | Colour | `guidance/03-colour/palette-and-meaning.md`, `themes-and-forced-colours.md`, `evaluation.md` | Which combinations communicate clearly across contexts and preferences? |
 | Logos and graphic language | `guidance/04-identity/logos-icons-and-shape.md` | How is identity preserved without dependence on one cue? |
 | Photography and representation | `guidance/05-imagery/photography-and-representation.md` | Whose experiences and which messages are represented? |
-| Text alternatives | `guidance/06-text-alternatives/decision-process.md`, `writing-and-examples.md`, `people-and-representation.md`, `complex-content-and-publishing.md` | What meaning or function must survive without the image? |
+| Text alternatives | `guidance/06-text-alternatives/decision-process.md`, `writing-and-examples.md`, `people-and-representation.md`, `complex-content-and-publishing.md` | What meaning or function must be preserved when a visual treatment is unavailable or adapted? |
 | Verbal identity | `guidance/07-language/voice-tone-and-comprehension.md` | Does the brand speak clearly and appropriately to the situation? |
 | Composition and interaction | `guidance/08-layout-and-interaction/layout.md`, `actions-dialogs-and-feedback.md` | Can people follow, act, orientate and recover? |
 | Motion, sound and video | `guidance/09-motion-sound-and-video/motion-and-audio.md`, `video-and-captions.md` | Does expression remain useful when a sensory route is unavailable? |
@@ -35,6 +37,6 @@ Paths without a directory prefix in the same table cell belong to the directory 
 
 ## Supporting material
 
-`REPOSITORY_DESIGN.md` explains the architecture, ownership and development order. `templates/` contains reusable decision, asset and evaluation records. `governance/` contains the editorial rules, sanitised source map and inherited reference register. `RELATED_DOUBLE_FW_RESOURCES.md` provides the approved connections to related Double-FW material.
+`governance/` contains the editorial rules and source history used to shape this repository. `RELATED_DOUBLE_FW_RESOURCES.md` identifies the approved external connections within the Double FW resource set. This repository is intentionally self-contained and does not depend on missing design or template files.
 
-Digital first means designing live content, adaptable presentation and nonvisual meaning from the outset. Print, packaging and physical identity remain connected applications; they do not determine digital typography, layout or interaction rules.
+Digital first means designing live content, adaptable presentation and nonvisual meaning from the outset. Print, packaging and physical identity remain connected applications; they do not determine accessibility without evidence of their lived use.
