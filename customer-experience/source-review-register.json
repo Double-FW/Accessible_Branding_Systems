@@ -1,0 +1,286 @@
+{
+  "schema_version": "1.0.0",
+  "review_date": "2026-12-14",
+  "review_type": "Agent-assisted editorial desk review",
+  "human_review_state": "No human review or organisational adoption recorded",
+  "purpose": "Source provenance for ABS-CX01 and the Customer Experience application collection",
+  "local_baseline": {
+    "repository": "Double-FW/Accessible_Branding_Systems",
+    "commit_sha": "4c16a00c71416c26a83844ea49ffa7f54d46d4da",
+    "inspected_guidance": [
+      {
+        "path": "guidance/01-foundations/brand-experience.md",
+        "blob_sha": "a592e71fea05c4a29f1fec533d76e49932337fdf",
+        "review_scope": "Selected opening sections relevant to the application; routing is not a complete guide assessment"
+      },
+      {
+        "path": "guidance/07-language/voice-tone-and-comprehension.md",
+        "blob_sha": "20773000f7ada2bb7ae6ffdb1dd8ec7397e334ed",
+        "review_scope": "Selected opening sections relevant to the application; routing is not a complete guide assessment"
+      },
+      {
+        "path": "guidance/08-layout-and-interaction/actions-dialogs-and-feedback.md",
+        "blob_sha": "73d29864454c868bc0b749f97f0ed1137c226314",
+        "review_scope": "Selected opening sections relevant to the application; routing is not a complete guide assessment"
+      },
+      {
+        "path": "guidance/10-customer-experience/journeys-and-campaigns.md",
+        "blob_sha": "55e3f80bef605aaf53fc7d8b9db4e191e5f262fc",
+        "review_scope": "Complete guide"
+      },
+      {
+        "path": "guidance/11-implementation/tokens-assets-and-handover.md",
+        "blob_sha": "d9857b8af435edb8846cbbd2e0bbe15a3ea007e3",
+        "review_scope": "Selected opening sections relevant to the application; routing is not a complete guide assessment"
+      },
+      {
+        "path": "guidance/12-evaluation/research-and-measurement.md",
+        "blob_sha": "a98431484ed6521a9190a3a7da1375ebaae31866",
+        "review_scope": "Selected opening sections relevant to the application; routing is not a complete guide assessment"
+      },
+      {
+        "path": "guidance/12-evaluation/data-ethics-and-change.md",
+        "blob_sha": "26c0741d38c618528ce5723b0f566f2ff369a272",
+        "review_scope": "Selected opening sections relevant to the application; routing is not a complete guide assessment"
+      },
+      {
+        "path": "guidance/02-typography/digital-typesetting.md",
+        "blob_sha": "b3307c2c3af65dbcdae5088c04baff9d3d98f54d",
+        "review_scope": "Selected opening sections relevant to the application; routing is not a complete guide assessment"
+      },
+      {
+        "path": "guidance/03-colour/palette-and-meaning.md",
+        "blob_sha": "c39361564e243b6b3357c2d4942e1790f74bab4f",
+        "review_scope": "Selected opening sections relevant to the application; routing is not a complete guide assessment"
+      },
+      {
+        "path": "guidance/06-text-alternatives/decision-process.md",
+        "blob_sha": "9380c81eb318d8c8d31d15e5e25701b97c3ae92e",
+        "review_scope": "Selected opening sections relevant to the application; routing is not a complete guide assessment"
+      },
+      {
+        "path": "guidance/09-motion-sound-and-video/video-and-captions.md",
+        "blob_sha": "bcb5dd8734ce57976b009685287b2d547c51073d",
+        "review_scope": "Selected opening sections relevant to the application; routing is not a complete guide assessment"
+      }
+    ],
+    "governance_context": [
+      "AGENTS.md",
+      "README.md",
+      "RELATED_DOUBLE_FW_RESOURCES.md",
+      "governance/editorial-policy.md",
+      "governance/editorial-decisions.md",
+      "governance/inherited-reference-register.md",
+      "governance/source-map.md",
+      "governance/double-fw-integration-map.md",
+      "governance/inclusive-brand-and-communications-governance.md",
+      "governance/reusable-records.md",
+      "governance/source-review-register.json"
+    ],
+    "preservation": "No changes to the original 23 guidance/ files"
+  },
+  "sources": [
+    {
+      "repository": "Double-FW/Inclusive_customer_lifecycle_mapping_and_flow",
+      "commit_sha": "d4fbab70147692be3284121ee6975d90443aa5d8",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "540d75ce3feee01da4e1628a0d0388eaffcd18c9",
+          "url": "https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/d4fbab70147692be3284121ee6975d90443aa5d8/README.md",
+          "reviewed_sections": [
+            "Overview and maintained navigation"
+          ]
+        },
+        {
+          "path": "Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+          "blob_sha": "14e867f8603ffe89d5e720d980620c62deb114ac",
+          "url": "https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/d4fbab70147692be3284121ee6975d90443aa5d8/Inclusive_Customer_Lifecycle_Mapping_and_Flow.md",
+          "reviewed_sections": [
+            "Purpose and scope",
+            "Brand experience as the organising promise",
+            "C00–C10 lifecycle sections",
+            "Customer email throughout the lifecycle"
+          ]
+        },
+        {
+          "path": "Inclusive_Shopping_and_Fair_Trade_Guidance.md",
+          "blob_sha": "71ef11c3db56b629ea1d875c45f28fd70e4b5910",
+          "url": "https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow/blob/d4fbab70147692be3284121ee6975d90443aa5d8/Inclusive_Shopping_and_Fair_Trade_Guidance.md",
+          "reviewed_sections": [
+            "Complete guide"
+          ]
+        }
+      ],
+      "use_limit": "Editorial synthesis and task routing; no whole-repository validation, participant findings, deployed process or adoption is implied."
+    },
+    {
+      "repository": "Double-FW/Fair_Trade_UX_design_system",
+      "commit_sha": "e08a7ffef20ee8f53da5d16c41a0b6242794cc08",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "be685b0b4d2bb47c70e591767fe6cfca5d1bac76",
+          "url": "https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/e08a7ffef20ee8f53da5d16c41a0b6242794cc08/README.md",
+          "reviewed_sections": [
+            "Overview and maintained navigation"
+          ]
+        },
+        {
+          "path": "Agent_Journey_Routing_Index.md",
+          "blob_sha": "e25d8fb0776fd93e760ac6857b0fc31e49525c96",
+          "url": "https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/e08a7ffef20ee8f53da5d16c41a0b6242794cc08/Agent_Journey_Routing_Index.md",
+          "reviewed_sections": [
+            "Complete index; numbered implementation sections remain discovery routes requiring task-specific inspection"
+          ]
+        },
+        {
+          "path": "POURS-interaction-acceptance.md",
+          "blob_sha": "10dab2f1dcbb7f1dee88531d1ac48d9a06f0e4c2",
+          "url": "https://github.com/Double-FW/Fair_Trade_UX_design_system/blob/e08a7ffef20ee8f53da5d16c41a0b6242794cc08/POURS-interaction-acceptance.md",
+          "reviewed_sections": [
+            "Introduction and opening matrix rows FT-01–FT-05; other FT routes identified through the journey routing index, not a full matrix review"
+          ]
+        }
+      ],
+      "use_limit": "Editorial synthesis and task routing; no whole-repository validation, participant findings, deployed process or adoption is implied."
+    },
+    {
+      "repository": "Double-FW/Accessible-Email-Design",
+      "commit_sha": "8683898241339b725337f182c6cc38cfbdcb800f",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "9172c027416048b20716e7ee96d0809412fd2a85",
+          "url": "https://github.com/Double-FW/Accessible-Email-Design/blob/8683898241339b725337f182c6cc38cfbdcb800f/README.md",
+          "reviewed_sections": [
+            "Overview and maintained navigation"
+          ]
+        },
+        {
+          "path": "Email_Accessibility.md",
+          "blob_sha": "f10c59b081582205101cfbfac736d3d994813229",
+          "url": "https://github.com/Double-FW/Accessible-Email-Design/blob/8683898241339b725337f182c6cc38cfbdcb800f/Email_Accessibility.md",
+          "reviewed_sections": [
+            "Complete maintained guide; linked external standards not imported"
+          ]
+        }
+      ],
+      "use_limit": "Editorial synthesis and task routing; no whole-repository validation, participant findings, deployed process or adoption is implied."
+    },
+    {
+      "repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+      "commit_sha": "0b6a6998f9c05edcf6f883bced334f178148c6f7",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "787b63394310401097458fdda0929fb558cccd8f",
+          "url": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0b6a6998f9c05edcf6f883bced334f178148c6f7/README.md",
+          "reviewed_sections": [
+            "Overview and maintained navigation"
+          ]
+        },
+        {
+          "path": "POURS_Access_Experience_and_Brand_Promise.md",
+          "blob_sha": "2ba2abdf992af3012b53d090e9147bd0ebe6d7f9",
+          "url": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0b6a6998f9c05edcf6f883bced334f178148c6f7/POURS_Access_Experience_and_Brand_Promise.md",
+          "reviewed_sections": [
+            "Complete current framework; historical essay not used as current interpretation"
+          ]
+        }
+      ],
+      "use_limit": "Editorial synthesis and task routing; no whole-repository validation, participant findings, deployed process or adoption is implied."
+    },
+    {
+      "repository": "Double-FW/Inclusive-Games-Design",
+      "commit_sha": "6e1a24f421229698add842da8a2246cdf57be6ae",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "62a1ad2adff96b95450bd60b27e7964d2c6fd8b3",
+          "url": "https://github.com/Double-FW/Inclusive-Games-Design/blob/6e1a24f421229698add842da8a2246cdf57be6ae/README.md",
+          "reviewed_sections": [
+            "Overview and maintained navigation"
+          ]
+        },
+        {
+          "path": "Inclusive_Game_Purchases_and_Agentic_Support.md",
+          "blob_sha": "61de1ae519a453812def8c5690aa0a5123267fd8",
+          "url": "https://github.com/Double-FW/Inclusive-Games-Design/blob/6e1a24f421229698add842da8a2246cdf57be6ae/Inclusive_Game_Purchases_and_Agentic_Support.md",
+          "reviewed_sections": [
+            "Introduction and expectations",
+            "Complete purchase journey and three purchase routes",
+            "Purchase and account communications by email",
+            "Respect existing accessibility choices: opening explanation and points 1–5; later sections not fully inspected"
+          ]
+        }
+      ],
+      "use_limit": "Editorial synthesis and task routing; no whole-repository validation, participant findings, deployed process or adoption is implied."
+    },
+    {
+      "repository": "Double-FW/VR_XR_and_AR_Accessibility",
+      "commit_sha": "c56ed6a28260ff2712495a93a3e8c03c33076728",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "44e8c69e703ab05a4fac48036de0c1a8b91ca9f9",
+          "url": "https://github.com/Double-FW/VR_XR_and_AR_Accessibility/blob/c56ed6a28260ff2712495a93a3e8c03c33076728/README.md",
+          "reviewed_sections": [
+            "Overview and maintained navigation"
+          ]
+        },
+        {
+          "path": "Inclusive_Design_Guidance_VR_XR_AR.md",
+          "blob_sha": "f302356224be5710128fbaeaaf7cfe11647794e9",
+          "url": "https://github.com/Double-FW/VR_XR_and_AR_Accessibility/blob/c56ed6a28260ff2712495a93a3e8c03c33076728/Inclusive_Design_Guidance_VR_XR_AR.md",
+          "reviewed_sections": [
+            "Design the whole journey",
+            "Make personalisation available from the beginning",
+            "Make the companion experience genuinely useful",
+            "T23 Service delivery and support",
+            "T24 Comparable outcomes across modes"
+          ]
+        }
+      ],
+      "use_limit": "Editorial synthesis and task routing; no whole-repository validation, participant findings, deployed process or adoption is implied."
+    },
+    {
+      "repository": "Double-FW/Inclusive-Media-Interfaces",
+      "commit_sha": "59ddde1f56404501a48f8fd39098adde05b3cf0b",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "2d49eb12a580e640879806d847cb157b61c2afcc",
+          "url": "https://github.com/Double-FW/Inclusive-Media-Interfaces/blob/59ddde1f56404501a48f8fd39098adde05b3cf0b/README.md",
+          "reviewed_sections": [
+            "Overview and maintained navigation"
+          ]
+        },
+        {
+          "path": "Connected_TV.md",
+          "blob_sha": "f2957055f10540a43a863f3dfd87727f9c64be43",
+          "url": "https://github.com/Double-FW/Inclusive-Media-Interfaces/blob/59ddde1f56404501a48f8fd39098adde05b3cf0b/Connected_TV.md",
+          "reviewed_sections": [
+            "Complete guide"
+          ]
+        },
+        {
+          "path": "Accessible_Interactive_Media_Control.md",
+          "blob_sha": "da977ceb03344e815de2080109b246af275aa248",
+          "url": "https://github.com/Double-FW/Inclusive-Media-Interfaces/blob/59ddde1f56404501a48f8fd39098adde05b3cf0b/Accessible_Interactive_Media_Control.md",
+          "reviewed_sections": [
+            "Complete guide"
+          ]
+        }
+      ],
+      "use_limit": "Editorial synthesis and task routing; no whole-repository validation, participant findings, deployed process or adoption is implied."
+    }
+  ],
+  "evidence_limits": [
+    "Examples and evaluation activities in ABS-CX01 are synthetic planning material, not executed tests.",
+    "Source material was used for methodological guidance and scoped application; linked technical requirements require current owning-source review before implementation.",
+    "No new standards criteria, legal mappings, raw participant data or third-party research were imported.",
+    "Rights and source qualifications remain with their owners; a source link does not authorise copying or processing private data."
+  ],
+  "maintenance": "Inspect maintained owning guidance before consequential reuse; retain the applied commit, identifiers, status and limitations in the working record. Preserve the earlier governance register's historical review claims."
+}
