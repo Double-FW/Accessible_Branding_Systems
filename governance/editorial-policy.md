@@ -47,3 +47,11 @@ Keep emotional accessibility central to equivalent brand opportunity while disti
 Linking does not copy or relicense a source. The casting and drama overviews identify CC BY 4.0 rather than this repository's MIT licence. Verify current licences, attribution and source-level rights before reuse, including historical extracts and third-party material. The review register records inspection, not complete rights clearance.
 
 Publish methods, blank records, clearly labelled synthetic examples and appropriately reviewed aggregate findings where authorised. Keep raw participant data, private performer/customer information, recordings, identifiable complaints and credentials out of this repository and unapproved AI services. Proposed governance controls remain proposals until actually adopted and implemented.
+
+## Customer Experience application extension — 14 December 2026
+
+The owner additionally authorised a separate Customer Experience folder drawing on the original guidance and Brand POUR+S, with Inclusive customer lifecycle mapping and flow, Fair Trade UX design system and Accessible Email Design as additional Double-FW sources. Existing games, XR and media resources are applied to finding, purchasing, engaging and customer care.
+
+Use the [Customer Experience guide](../customer-experience/01-brand-values-through-customer-journeys.md) and its [source register](../customer-experience/source-review-register.json). This extends the approved application source set from the original 22 governance repositories to 25 repositories. The original governance register remains a historical review record; the Customer Experience register identifies newly inspected files and selected sections.
+
+Preserve the canonical lifecycle and applicable retail identifiers, source status and platform limits. New prose, worked examples and proposed evaluation activities are editorial application guidance, not completed research. The original guidance/ files remain unchanged; this extension adds no third-party research, standards criteria or legal mappings.

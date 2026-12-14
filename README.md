@@ -13,7 +13,7 @@ Accessible branding therefore connects the brand promise to meaningful customer 
 1. Establish the brand promise, audiences and intended outcomes in `guidance/01-foundations/brand-experience.md`.
 2. Develop typography, colour, imagery and language together. Their implementation should preserve recognition and meaning across different access approaches.
 3. Use the detailed guidance in each topic directory to specify assets, variants and permitted applications.
-4. Carry those decisions into interactions, campaigns and customer journeys.
+4. Carry those decisions into interactions, campaigns and customer journeys using the [Customer Experience guide](customer-experience/01-brand-values-through-customer-journeys.md).
 5. Evaluate technical behaviour, practical use and emotional interpretation separately, then consider their relationship.
 
 ## Topic navigation
@@ -34,6 +34,12 @@ Accessible branding therefore connects the brand promise to meaningful customer 
 | Evaluation and governance | `guidance/12-evaluation/research-and-measurement.md`, `data-ethics-and-change.md` | What evidence supports the decisions, and what should change? |
 
 Paths without a directory prefix in the same table cell belong to the directory named by that cell's first path.
+
+## Customer Experience
+
+The [Customer Experience folder](customer-experience/README.md) applies brand values and the Brand POUR+S emotional principles to complete journeys and the processes behind them. Its [first guide](customer-experience/01-brand-values-through-customer-journeys.md) draws on the existing branding guidance and connects lifecycle mapping, Fair Trade retail interactions, games, XR, media and email.
+
+Use it to make finding, purchasing, engaging and customer care expressions of the same values, including fulfilment, supplier handoffs, support, renewal and leaving. It is proposed practice for review and customer validation; the [source register](customer-experience/source-review-register.json) records the inspected material.
 
 ## Supporting material
 

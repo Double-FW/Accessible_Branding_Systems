@@ -1,6 +1,6 @@
 ---
 title: "Agent instructions for accessible branding systems and brand management"
-version: "1.1.0"
+version: "1.2.0"
 author: "Double FW Ltd"
 date: "2026-12-14"
 language: "en-GB"
@@ -12,11 +12,13 @@ use_case:
   - "Develop and apply accessible branding guidance"
   - "Integrate inclusion into brand systems, campaign delivery and customer experience"
   - "Preserve values, emotional resonance, heritage and culture while removing barriers"
+  - "Connect brand values to lifecycle processes, retail, sector experiences and customer communications"
 status: "ready_for_maintainer_review"
 license: null
 license_note: "Follow the repository licence and underlying asset rights; this file grants no additional licence."
 source_baseline: "The 23 guidance files in the supplied accessible branding repository package, version 0.1.0"
 expected_guidance_file_count: 23
+expected_guidance_file_count_scope: "Existing guidance/ corpus only; customer-experience/ is a separate application collection."
 review:
   last_human_review: null
   review_interval_days: 90
@@ -61,7 +63,7 @@ If required brand context is absent, state the assumption and produce a useful d
 `must` rules below are agent operating obligations within this repository. `should` rules require a reasoned alternative when unsuitable. They do not create new legal requirements.
 
 ```yaml
-policy_version: "1.1.0"
+policy_version: "1.2.0"
 rule_namespace: "ABS-AG"
 rules:
   - id: "ABS-AG-01"
@@ -175,6 +177,14 @@ Paths below are relative to the repository root. Read the complete file for its 
 | `guidance/12-evaluation/data-ethics-and-change.md` | Analytics, personalisation and governance | Minimise data, prevent profiling and retain accountable decisions and review triggers. |
 
 Read all affected topics for cross-cutting changes. A palette change affects imagery, captions, controls, themes and existing campaigns. A new typeface affects scripts, wrapping, fallback and identity. Reusing a previously approved asset does not remove contextual review.
+
+### Customer Experience application routing
+
+Use [Customer Experience](customer-experience/README.md) and [Brand values through customer journeys](customer-experience/01-brand-values-through-customer-journeys.md) when a task spans finding, choosing, purchasing, receiving, engaging, customer care, renewal or exit. Draw from the relevant existing guidance above without changing its source identity.
+
+Retain the lifecycle source's C00–C10 stages and Fair Trade's applicable FT/FTQA identities. The new guide connects the brand promise to customer-facing behaviour, backstage processes, supplier handoffs, communication, ownership and evidence; it does not replace those specialist sources. Select game, XR and media requirements according to the actual activity, and apply Accessible Email Design when a message supports a customer task.
+
+Record exact sources and actual state across channels. Do not infer payment, entitlement, activation, resolved support or a person's feelings from a sent message or an isolated interaction. Inspect maintained owning documents before implementation; the [Customer Experience source register](customer-experience/source-review-register.json) states this addition's review scope. Continue to use the governance records and actual task authority.
 
 ## 5. Preserve values, heritage, emotional resonance and culture
 
@@ -356,7 +366,7 @@ An agent may draft and recommend; it must not certify legal compliance, invent s
 
 ## 10. Reusable response templates and examples
 
-Use the [decision](governance/reusable-records.md#decision-record), [asset](governance/reusable-records.md#asset-record) and [evaluation](governance/reusable-records.md#evaluation-record) fields in the organisation\'s existing authorised records system. Extend fields proportionately in the working record; do not invent completed approvals or create competing sources of truth.
+Use the [decision](governance/reusable-records.md#decision-record), [asset](governance/reusable-records.md#asset-record) and [evaluation](governance/reusable-records.md#evaluation-record) fields in the organisation's existing authorised records system. Extend fields proportionately in the working record; do not invent completed approvals or create competing sources of truth.
 
 ### Brand-management recommendation
 
@@ -424,6 +434,10 @@ Before handover:
 For edits to this instruction file, verify every routed path, unique rule ID, metadata field and decision-flow transition. Update the version and changelog for material policy changes. Human review metadata must record an actual review, never an agent's assumption.
 
 ## 12. Changelog
+
+### 1.2.0 — 14 December 2026
+
+Added a separate Customer Experience application route connecting Brand POUR+S, the existing guidance, canonical lifecycle stages, Fair Trade retail interactions, games, XR, media and email. Recorded source-review scope and preserved all 23 files under guidance/. The 19 operating rule IDs and decision-flow transitions remain unchanged.
 
 ### 1.1.0 — 14 December 2026
 

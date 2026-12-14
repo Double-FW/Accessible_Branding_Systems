@@ -83,3 +83,15 @@ These are synthetic planning examples, not completed campaigns, approvals or par
 Keep detailed requirements with the source that owns them. Use this map to route decisions and record the actual sources applied in the [reusable records](reusable-records.md). Do not create a duplicate corpus of all linked guides.
 
 The [source review register](source-review-register.json) distinguishes inspected files from discovery routes. It preserves the editorial baseline; it does not freeze future implementation to old advice. On consequential reuse, inspect the maintained source, record any change and reassess affected decisions. Retain qualifications, source identity and rights context in downstream retrieval.
+
+## Customer Experience application extension
+
+The original 22-resource map above is supplemented by three sources authorised for the [Customer Experience collection](../customer-experience/README.md). See [Brand values through customer journeys](../customer-experience/01-brand-values-through-customer-journeys.md) for their combined use with the existing games, XR and media routes.
+
+| Owning source | Trigger and integration | Output and responsible role | Evidence limit |
+| --- | --- | --- | --- |
+| [Inclusive customer lifecycle mapping and flow](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow) | A task spans discovery, commitment, receipt, use, care or exit; connect brand values to visible and backstage service behaviour. | C00–C10 journey/service blueprint and outcome plan; lifecycle/service owner | A canonical planning framework is not evidence that a customer journey has been tested. |
+| [Fair Trade UX design system](https://github.com/Double-FW/Fair_Trade_UX_design_system) | Implement or review digital retail interactions and their dependencies. | Applicable FT patterns and FTQA procedures with source revision; product/engineering/QA owners | Read owning sections before implementation. HTML guidance is not a native-platform implementation or proof of a whole customer outcome. |
+| [Accessible Email Design](https://github.com/Double-FW/Accessible-Email-Design) | Customer account, offer, purchase, fulfilment, care, renewal or closure communication uses email. | Message and receiving-journey specification, final-client review and scoped findings; communications/channel and service owners | Drafted, sent and delivered messages do not establish understanding, completed action or resolved care. |
+
+The [Customer Experience source register](../customer-experience/source-review-register.json) records the additional inspected revisions and substantive-section limits. The earlier governance register retains its original review scope.

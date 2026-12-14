@@ -26,3 +26,15 @@ Repository overviews and the specifically identified documents were inspected on
 Use POURS for brand experience questions and Synchronistic Design to coordinate intent, context, specialist activity and evidence. Apply the other principles and specialist resources according to the task triggers in the [integration map](governance/double-fw-integration-map.md). Detailed requirements stay with their owning sources.
 
 Before consequential reliance, inspect the current owning file and record its revision, status, applicability and rights in the [decision record](governance/reusable-records.md#decision-record). A source link is neither organisational adoption nor authority to publish, contact people or process private data. Preserve draft and historical qualifications, and resolve source conflicts through the [editorial policy](governance/editorial-policy.md).
+
+## Customer Experience application connections
+
+The [Customer Experience collection](customer-experience/README.md) extends the original governance set with three owner-requested resources and substantively reviews relevant sections of the existing POURS, games, XR and media sources. Its [first guide](customer-experience/01-brand-values-through-customer-journeys.md) connects brand values to processes and complete journeys.
+
+| Owning resource | Integration |
+| --- | --- |
+| [Inclusive customer lifecycle mapping and flow](https://github.com/Double-FW/Inclusive_customer_lifecycle_mapping_and_flow) | Preserve C00–C10; connect customer intention, emotional meaning, operations, handoffs and outcomes. |
+| [Fair Trade UX design system](https://github.com/Double-FW/Fair_Trade_UX_design_system) | Route retail discovery, comparison, commitment, payment, confirmation and care through maintained patterns and applicable FT/FTQA checks. |
+| [Accessible Email Design](https://github.com/Double-FW/Accessible-Email-Design) | Connect account, offer, order, fulfilment, customer-care and exit messages to the delivered message and receiving journey. |
+
+The [Customer Experience source register](customer-experience/source-review-register.json) records the exact additional files, commits and reviewed-section limits. It supplements the earlier governance review without changing its historical inspection claims or the 23 original guidance files.

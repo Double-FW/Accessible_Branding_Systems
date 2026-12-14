@@ -36,3 +36,9 @@ The original source IDs above describe the unchanged guidance corpus. Do not ret
 The [Double-FW integration map](double-fw-integration-map.md) records how the 22 owner-requested repositories connect to marketing and communications decisions. The [source review register](source-review-register.json) records inspected external paths, commit and blob SHAs, review scope and rights qualifications. All 22 README files and the two identified current POURS guides were inspected; the rest of their contents are discovery routes requiring task-specific review, not a completed whole-repository assessment.
 
 The governance synthesis also uses the existing local foundations, implementation and two evaluation guides. Their starting revision is recorded in the register. Newly written workflow tables and blank records are proposals, not quoted source requirements or completed research. The inherited WCAG reference register retains its original scope without added emotional or legal mappings.
+
+## Customer Experience application sources — 14 December 2026
+
+The [Customer Experience collection](../customer-experience/README.md) applies the original guidance to brand-led processes and whole journeys. Its [first guide](../customer-experience/01-brand-values-through-customer-journeys.md) uses the canonical lifecycle, Fair Trade's retail routes, sector-specific games/XR/media considerations and email guidance.
+
+The [Customer Experience source review register](../customer-experience/source-review-register.json) records its local baseline, inspected external files and selected-section limits. It supplements the earlier governance review; it does not replace original source IDs or claim new sources underpinned unchanged guides. The new guide's ABS-CX01 identity is separate from the existing journeys guide's ABS-CXJ identity.
