@@ -37,6 +37,10 @@ Paths without a directory prefix in the same table cell belong to the directory 
 
 ## Supporting material
 
-`governance/` contains the editorial rules and source history used to shape this repository. `RELATED_DOUBLE_FW_RESOURCES.md` identifies the approved external connections within the Double FW resource set. This repository is intentionally self-contained and does not depend on missing design or template files.
+For marketing and communications strategy, start with [Inclusive brand and communications governance](governance/inclusive-brand-and-communications-governance.md). It connects brand promises, emotional accessibility, design thinking, production, customer experience and evidence. Emotional equivalence concerns comparable access to meaning and dignity; it does not require everyone to feel the same way.
+
+Use the [Double-FW integration map](governance/double-fw-integration-map.md) to select specialist sources by task and the [reusable records](governance/reusable-records.md) to connect decisions, assets and evaluation within existing workflows. [Related resources](RELATED_DOUBLE_FW_RESOURCES.md) distinguishes the original guidance connections from the expanded governance sources; the [review register](governance/source-review-register.json) records exact inspected revisions.
+
+The editorial policy, decisions, source map and inherited-reference register remain in `governance/` as provenance and evidence boundaries. The governance additions dated 14 December 2026 are proposals for local adoption; they do not imply implemented controls or completed customer research. All 23 files under `guidance/` retain their existing contents.
 
 Digital first means designing live content, adaptable presentation and nonvisual meaning from the outset. Print, packaging and physical identity remain connected applications; they do not determine accessibility without evidence of their lived use.

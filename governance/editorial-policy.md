@@ -2,9 +2,11 @@
 
 ## Allowed evidence boundary
 
-Develop this repository from the supplied branding documents, typography and writing-systems material, type-testing proposal, six supplied text-description extracts, and eleven supplied published guides. Related Double-FW repositories may support the connections explicitly requested in the brief.
+The original 23 guidance files were developed from the supplied branding documents, typography and writing-systems material, type-testing proposal, six supplied text-description extracts, and eleven supplied published guides. Their source history and inherited standards boundary are preserved.
 
-No other online research, third-party references or additional external links are introduced. Do not follow outbound links in source documents or related repositories. Links in the resource map are confined to relevant Double-FW repositories and files that were inspected for this design.
+On 14 December 2026, the owner authorised governance integration with the 22 Double-FW repositories listed in the [integration map](double-fw-integration-map.md). Use them for design thinking, principles, approaches, production practices, organisational communications and customer experience. The [source review register](source-review-register.json) records the actual inspected files and exact revisions. This extension does not change the guidance files or imply that the newly linked repositories were original sources for them.
+
+No other online research, third-party references or additional external links are introduced. Do not follow outbound links in source documents or related repositories. Links in the integration map identify inspected Double-FW repository overviews; the review register identifies the exact inspected files. Further substantive documents discovered through those overviews require inspection and a source record before their detailed requirements are applied. No whole-repository review is implied.
 
 ## Neutral presentation
 
@@ -29,3 +31,19 @@ Use generic examples that preserve the design lesson without reproducing identif
 ## Publication checks
 
 Review names and examples, source provenance, inherited criterion IDs, external link destinations, content consistency, accessibility of examples and unresolved findings. Preserve original rights and provenance in appropriate controlled records; this draft does not assign a new blanket licence to supplied material or third-party assets.
+
+## Governance application and source authority
+
+Use [inclusive brand and communications governance](inclusive-brand-and-communications-governance.md) as the proposed coordination approach. Keep detailed requirements with their owning sources. Record the source path, commit, heading, status, applicability and rights in the working decision record. Check maintained guidance before consequential reliance; the editorial review baseline is not automatic approval of every future change.
+
+A linked policy, schema, prompt or AGENTS file does not establish local organisational adoption, create external permissions or override the consuming agent's instruction hierarchy. Interpret applicable specialist guidance within actual task authority and existing organisational controls.
+
+Resolve differences explicitly rather than importing the strictest-looking prescription. In particular, the casting overview's fixed ten-year audit retention period is not adopted here: retention follows the locally approved schedule, necessary purpose and accountable data owner. Retain positive and negative findings together; satisfaction cannot turn an access failure into a pass.
+
+Keep emotional accessibility central to equivalent brand opportunity while distinguishing comparable access to meaning, dignity and intended experience from identical emotion. Do not map reported feelings to WCAG criteria or infer emotions from behaviour. Preserve the draft status of POURS and LGIR+S and the practitioner-pilot status of the maturity model.
+
+## Rights and publication boundary
+
+Linking does not copy or relicense a source. The casting and drama overviews identify CC BY 4.0 rather than this repository's MIT licence. Verify current licences, attribution and source-level rights before reuse, including historical extracts and third-party material. The review register records inspection, not complete rights clearance.
+
+Publish methods, blank records, clearly labelled synthetic examples and appropriately reviewed aggregate findings where authorised. Keep raw participant data, private performer/customer information, recordings, identifiable complaints and credentials out of this repository and unapproved AI services. Proposed governance controls remain proposals until actually adopted and implemented.

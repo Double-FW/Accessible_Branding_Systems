@@ -1,6 +1,12 @@
 # Related Double-FW resources
 
-These are the only added online connections in this proposal. They are confined to the requested Double-FW resource set. Each has a defined role; do not import its unrelated references or third-party examples.
+For current marketing and communications work, use the [Double-FW integration map](governance/double-fw-integration-map.md). It covers all 22 repositories requested for governance integration, with task triggers, practical outputs, responsible roles and evidence limits. The [governance document](governance/inclusive-brand-and-communications-governance.md) explains how they work together; the [source review register](governance/source-review-register.json) pins the inspected files and revisions.
+
+The expanded set informs governance and application workflows. It does not change the original sources or text of the 23 guidance files. Do not automatically import a linked source's unrelated references, organisational examples, runtime instructions or reuse terms.
+
+## Original guidance connections
+
+The table below preserves the original proposal's resource roles and review qualifications. The 14 December governance review does not claim a fresh inspection of the legacy Cognitive UX or Charts, Graphs and Maps resources.
 
 | Resource | Where it connects | How to use it |
 | --- | --- | --- |
@@ -14,3 +20,9 @@ These are the only added online connections in this proposal. They are confined 
 | [Accessible Charts, Graphs and Maps](https://github.com/Double-FW/Accessible_Charts_Graphs_and_Maps) | Colour, complex alternatives and data storytelling | Preserve questions, values, relationships, choices and comparable exploration. Its inspected overview informs the integration; do not import a new standards mapping. |
 
 Repository overviews and the specifically identified documents were inspected on 1 November 2026. No claim is made that every document in each linked repository was reviewed. Related resources inform this design only within the brief's source and reference boundaries.
+
+## Applying the expanded governance connections
+
+Use POURS for brand experience questions and Synchronistic Design to coordinate intent, context, specialist activity and evidence. Apply the other principles and specialist resources according to the task triggers in the [integration map](governance/double-fw-integration-map.md). Detailed requirements stay with their owning sources.
+
+Before consequential reliance, inspect the current owning file and record its revision, status, applicability and rights in the [decision record](governance/reusable-records.md#decision-record). A source link is neither organisational adoption nor authority to publish, contact people or process private data. Preserve draft and historical qualifications, and resolve source conflicts through the [editorial policy](governance/editorial-policy.md).
