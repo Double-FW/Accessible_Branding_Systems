@@ -28,3 +28,11 @@ This map records content coverage without reproducing institution-specific title
 | G11 | Typographic accessibility guide | Relative sizing, spacing, user overrides and fallback |
 
 The source descriptions identify the material used; they are not claims that every sentence was retained. The guidance reorganises, reconciles and generalises the inputs for a digital branding system.
+
+## Governance source extension — 14 December 2026
+
+The original source IDs above describe the unchanged guidance corpus. Do not retrospectively assign the newer governance connections to those guides.
+
+The [Double-FW integration map](double-fw-integration-map.md) records how the 22 owner-requested repositories connect to marketing and communications decisions. The [source review register](source-review-register.json) records inspected external paths, commit and blob SHAs, review scope and rights qualifications. All 22 README files and the two identified current POURS guides were inspected; the rest of their contents are discovery routes requiring task-specific review, not a completed whole-repository assessment.
+
+The governance synthesis also uses the existing local foundations, implementation and two evaluation guides. Their starting revision is recorded in the register. Newly written workflow tables and blank records are proposals, not quoted source requirements or completed research. The inherited WCAG reference register retains its original scope without added emotional or legal mappings.

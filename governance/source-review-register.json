@@ -1,0 +1,382 @@
+{
+  "schema_version": "1.0.0",
+  "review_date": "2026-12-14",
+  "review_type": "Agent-assisted editorial desk review",
+  "human_review_state": "Not recorded; no human approval is inferred.",
+  "purpose": "Trace the sources inspected for the governance extension; not a validated research corpus or organisational adoption record.",
+  "local_baseline": {
+    "repository": "Double-FW/Accessible_Branding_Systems",
+    "commit_sha": "6a78c979267ea221b3377f4f07c61fb66c1f3729",
+    "inspected_files": [
+      {
+        "path": "README.md",
+        "blob_sha": "1206b37a7e665299c5335552df8a52f46c099d59"
+      },
+      {
+        "path": "AGENTS.md",
+        "blob_sha": "8eeb66fc52cc76022cff45e6472ffb16685b0bd7"
+      },
+      {
+        "path": "RELATED_DOUBLE_FW_RESOURCES.md",
+        "blob_sha": "1b8b5465a4726222699bde011cd22787ea3a5050"
+      },
+      {
+        "path": "governance/editorial-policy.md",
+        "blob_sha": "4255ba940cfe3f117260731643e788d4ab023a1d"
+      },
+      {
+        "path": "governance/editorial-decisions.md",
+        "blob_sha": "0473d8b639312d06c874b71ba2bc7bf770a2ad22"
+      },
+      {
+        "path": "governance/source-map.md",
+        "blob_sha": "b795e2ae7ba0f7836c5aa4c62c49683013cb1a47"
+      },
+      {
+        "path": "governance/inherited-reference-register.md",
+        "blob_sha": "136248acf9d9a3727a51a3838ef54d8ad607b51c"
+      },
+      {
+        "path": "guidance/01-foundations/brand-experience.md",
+        "blob_sha": "a592e71fea05c4a29f1fec533d76e49932337fdf"
+      },
+      {
+        "path": "guidance/11-implementation/tokens-assets-and-handover.md",
+        "blob_sha": "d9857b8af435edb8846cbbd2e0bbe15a3ea007e3"
+      },
+      {
+        "path": "guidance/12-evaluation/research-and-measurement.md",
+        "blob_sha": "a98431484ed6521a9190a3a7da1375ebaae31866"
+      },
+      {
+        "path": "guidance/12-evaluation/data-ethics-and-change.md",
+        "blob_sha": "26c0741d38c618528ce5723b0f566f2ff369a272"
+      }
+    ],
+    "guidance_changes": "None; all 23 guidance files retained byte-for-byte."
+  },
+  "external_review_boundary": "All 22 README files and two named POURS guides were inspected. Other linked documents are discovery routes, not inspected implementation requirements. Live repository links may change; commit URLs preserve this editorial review.",
+  "source_update_policy": "Inspect current owning guidance before consequential use, record the applied revision and reassess affected decisions; do not automatically import source changes.",
+  "sources": [
+    {
+      "repository": "Double-FW/POUR-for-Branding-Systems-and-CX",
+      "commit_sha": "0b6a6998f9c05edcf6f883bced334f178148c6f7",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "787b63394310401097458fdda0929fb558cccd8f",
+          "url": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0b6a6998f9c05edcf6f883bced334f178148c6f7/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        },
+        {
+          "path": "POURS_Access_Experience_and_Brand_Promise.md",
+          "blob_sha": "2ba2abdf992af3012b53d090e9147bd0ebe6d7f9",
+          "url": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0b6a6998f9c05edcf6f883bced334f178148c6f7/POURS_Access_Experience_and_Brand_Promise.md",
+          "review_scope": "Substantive framework/research guide inspected for emotional equivalence, research, source authority and evidence limits."
+        },
+        {
+          "path": "Brand_Values_and_Inclusive_Experience_Research.md",
+          "blob_sha": "7ace13b4d8fd6ac183098164378c4be7bbf7d654",
+          "url": "https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0b6a6998f9c05edcf6f883bced334f178148c6f7/Brand_Values_and_Inclusive_Experience_Research.md",
+          "review_scope": "Substantive framework/research guide inspected for emotional equivalence, research, source authority and evidence limits."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    },
+    {
+      "repository": "Double-FW/LGIR-S-Agentic-Experience-Principles",
+      "commit_sha": "c5d091fbf5c6f88279f3cb6195205fa393b178d2",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "0fd8a988068fddb12ebef4f025fde43179ea8c73",
+          "url": "https://github.com/Double-FW/LGIR-S-Agentic-Experience-Principles/blob/c5d091fbf5c6f88279f3cb6195205fa393b178d2/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    },
+    {
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "commit_sha": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "d6a5c4e8ae21a386e81924e8f41f50cf1162f4de",
+          "url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    },
+    {
+      "repository": "Double-FW/Inclusive_and_Effective_Design",
+      "commit_sha": "b3b3b89ba85d191b66158d8220a4dfad76b5a67d",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "5e31981078460cb3c88b2485c23a03758fd8dd58",
+          "url": "https://github.com/Double-FW/Inclusive_and_Effective_Design/blob/b3b3b89ba85d191b66158d8220a4dfad76b5a67d/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    },
+    {
+      "repository": "Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base",
+      "commit_sha": "afb911d2e33094491040604fffc83e1de052f39d",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "1a2e476df70e835cd22765664b438376b4edddeb",
+          "url": "https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/afb911d2e33094491040604fffc83e1de052f39d/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    },
+    {
+      "repository": "Double-FW/Accessible-Typography-for-UX-and-Brand-Systems",
+      "commit_sha": "12b23c2231a9da037e6ec8bfb5798d054c302c31",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "64b06b36019eace5a36f22c89844fb99744867e0",
+          "url": "https://github.com/Double-FW/Accessible-Typography-for-UX-and-Brand-Systems/blob/12b23c2231a9da037e6ec8bfb5798d054c302c31/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    },
+    {
+      "repository": "Double-FW/Synchronistic-Design-Formal-Operating-Model",
+      "commit_sha": "875d2e5bd47db673f5905804e3b5752aeaf65371",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "7ddfb327f81712cfba7b53ebbc3fb6f40b179036",
+          "url": "https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/875d2e5bd47db673f5905804e3b5752aeaf65371/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    },
+    {
+      "repository": "Double-FW/Accessible-Chatbots",
+      "commit_sha": "a4ee63183f98b3948bbd4847af2123e750032a18",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "fbf93eb8d2cf316283131ffd1ddfbe9b18b7d3d4",
+          "url": "https://github.com/Double-FW/Accessible-Chatbots/blob/a4ee63183f98b3948bbd4847af2123e750032a18/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    },
+    {
+      "repository": "Double-FW/Inclusive-Media-Interfaces",
+      "commit_sha": "59ddde1f56404501a48f8fd39098adde05b3cf0b",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "2d49eb12a580e640879806d847cb157b61c2afcc",
+          "url": "https://github.com/Double-FW/Inclusive-Media-Interfaces/blob/59ddde1f56404501a48f8fd39098adde05b3cf0b/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    },
+    {
+      "repository": "Double-FW/Accessible-Film-TV-and-Video-Content-Production-Management",
+      "commit_sha": "c0b6f8f8b3a1dfb7e85f000e7f6c0f6cc0a13495",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "436ce01a5aca6d7532171b85d28a5ab23f48ef2e",
+          "url": "https://github.com/Double-FW/Accessible-Film-TV-and-Video-Content-Production-Management/blob/c0b6f8f8b3a1dfb7e85f000e7f6c0f6cc0a13495/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    },
+    {
+      "repository": "Double-FW/Closed-Caption-Subtitles",
+      "commit_sha": "f9c2da645e5cc7618c5abc23cc3e7586b30afe68",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "3abbf3035aa301be63a2cd6ec446dddbc135547a",
+          "url": "https://github.com/Double-FW/Closed-Caption-Subtitles/blob/f9c2da645e5cc7618c5abc23cc3e7586b30afe68/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    },
+    {
+      "repository": "Double-FW/Audio-Descriptions",
+      "commit_sha": "e81806ba69b74e1eaa9b58939d8a1d1b52582d07",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "4257f927da93de932a13c01dbb09fe5566a01b9d",
+          "url": "https://github.com/Double-FW/Audio-Descriptions/blob/e81806ba69b74e1eaa9b58939d8a1d1b52582d07/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    },
+    {
+      "repository": "Double-FW/Creative-Disability-Casting-for-Film-and-TV-Drama",
+      "commit_sha": "ec14153531959e28cb3c54e7865a5768c2be2dd0",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "154dd3c1f5cf4dd5c1b77f33638efc178258b9b8",
+          "url": "https://github.com/Double-FW/Creative-Disability-Casting-for-Film-and-TV-Drama/blob/ec14153531959e28cb3c54e7865a5768c2be2dd0/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    },
+    {
+      "repository": "Double-FW/Drama-and-Disability",
+      "commit_sha": "f5ffbbd8725ef0c33df53078f057c41772a5c20f",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "05bdfebdfbb69e4ce3476c0b77931e63fd23f83a",
+          "url": "https://github.com/Double-FW/Drama-and-Disability/blob/f5ffbbd8725ef0c33df53078f057c41772a5c20f/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    },
+    {
+      "repository": "Double-FW/Inclusive-Multimodal-UX",
+      "commit_sha": "48a2f1dd42dd0abc69fa416908a7fad5cb5468c6",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "b598456331a36e2ac2952d2a39666a341952447e",
+          "url": "https://github.com/Double-FW/Inclusive-Multimodal-UX/blob/48a2f1dd42dd0abc69fa416908a7fad5cb5468c6/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    },
+    {
+      "repository": "Double-FW/VR_XR_and_AR_Accessibility",
+      "commit_sha": "c56ed6a28260ff2712495a93a3e8c03c33076728",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "44e8c69e703ab05a4fac48036de0c1a8b91ca9f9",
+          "url": "https://github.com/Double-FW/VR_XR_and_AR_Accessibility/blob/c56ed6a28260ff2712495a93a3e8c03c33076728/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    },
+    {
+      "repository": "Double-FW/Inclusive-Games-Design",
+      "commit_sha": "6e1a24f421229698add842da8a2246cdf57be6ae",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "62a1ad2adff96b95450bd60b27e7964d2c6fd8b3",
+          "url": "https://github.com/Double-FW/Inclusive-Games-Design/blob/6e1a24f421229698add842da8a2246cdf57be6ae/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    },
+    {
+      "repository": "Double-FW/Executive-and-Organisational-Commitments",
+      "commit_sha": "39596ca42b1f2efc19141c5aaea1d144b2a334cc",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "c0f6709048f46c08ed65bf2c3f8f7cd88b28d572",
+          "url": "https://github.com/Double-FW/Executive-and-Organisational-Commitments/blob/39596ca42b1f2efc19141c5aaea1d144b2a334cc/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    },
+    {
+      "repository": "Double-FW/Inclusion-and-Accessibility-Policy",
+      "commit_sha": "45dda545e3f3faca9dcd3eb3ec4189c4da829f6d",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "2921cbd5603fef5db41deaa099cdaefc8fe9c21a",
+          "url": "https://github.com/Double-FW/Inclusion-and-Accessibility-Policy/blob/45dda545e3f3faca9dcd3eb3ec4189c4da829f6d/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    },
+    {
+      "repository": "Double-FW/Accessibility_Demographics",
+      "commit_sha": "983a6d7d47fa58e54c03d63092da9ecc42675896",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "5212b449bf0bb7df9639df4777096708e566e2d0",
+          "url": "https://github.com/Double-FW/Accessibility_Demographics/blob/983a6d7d47fa58e54c03d63092da9ecc42675896/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    },
+    {
+      "repository": "Double-FW/Data_Ethics_and_Disability",
+      "commit_sha": "0286f4de6aac49de54260b6ebf7888a1c075d3c3",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "e1ee79a330789ce3c8813f801ccfd1b6e1931920",
+          "url": "https://github.com/Double-FW/Data_Ethics_and_Disability/blob/0286f4de6aac49de54260b6ebf7888a1c075d3c3/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    },
+    {
+      "repository": "Double-FW/AI-Accessibility-Maturity-Model",
+      "commit_sha": "58e0d511413d46994eae0472aa5bbb6409a14fd8",
+      "inspected_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "4d165e39ed534a5e43f5569bfe99b7ce8ffb0222",
+          "url": "https://github.com/Double-FW/AI-Accessibility-Maturity-Model/blob/58e0d511413d46994eae0472aa5bbb6409a14fd8/README.md",
+          "review_scope": "Repository overview and maintained-navigation inspection; substantive linked files require task-specific inspection."
+        }
+      ],
+      "integration_status": "Editorial routing recommendation; not evidence of local adoption, implementation or participant outcomes.",
+      "rights_review": "No complete rights clearance; verify source-level licence and attribution before copying."
+    }
+  ]
+}
