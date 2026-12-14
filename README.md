@@ -153,3 +153,9 @@ Keep generated question/answer pairs and fictional scenarios labelled as synthet
 ### Example request for an agent
 
 > Use the approved Accessible Branding Systems snapshot to review our customer journey. Start with the actual brand promise and customer goal. Retrieve the relevant discipline, governance and Customer Experience passages, then identify the specialist sources needed. Propose changes to customer-facing behaviour and supporting processes. Cite the exact source files, revisions and sections; preserve draft and fictional-example labels. Keep technical findings, observable outcomes and reported feelings separate. State what needs implementation checks or research with people. Work within the authorised task; do not invent approvals, participant evidence or completed integrations.
+
+## About the author
+Gareth Ford Williams is a senior leader in accessibility and inclusive design and co-founder of Double FW Ltd. His work spans accessibility, UX, technical standards, assistive technology and inclusive media. At the BBC, he led accessibility and UX work and chaired standards governance, translating research and policy into practical guidance.
+
+## About Double FW Ltd
+Double FW Ltd is a UK accessibility and inclusive design consultancy. It helps organisations build accessibility into strategy, governance, brands, products, content and services. Its public repositories provide practical guidance for people and AI-assisted workflows.
