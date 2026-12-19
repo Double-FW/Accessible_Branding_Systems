@@ -33,7 +33,7 @@ A technical pass does not establish trust. A favourable feeling does not erase a
 
 ## 2. Translate philosophy into design practice
 
-Use [Synchronistic Design](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model) to coordinate intent, context, specialist activity, evidence and learning. It can work within the organisation's existing design-thinking, service-design or delivery method.
+Use [Design Thinking: synchronistic operating cycle (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/operating-model/alignment-and-routing/synchronistic-operating-cycle.md) to coordinate intent, context, specialist activity, evidence and learning. It can work within the organisation's existing design-thinking, service-design or delivery method.
 
 | Principle | Practice in marketing and communications | Decision evidence |
 | --- | --- | --- |
@@ -45,7 +45,7 @@ Use [Synchronistic Design](https://github.com/Double-FW/Synchronistic-Design-For
 | Treat evidence as bounded | Separate sources, assumptions, observations, interpretations, generated examples and approvals. | Attributed findings with version, scope and limitations |
 | Learn across the system | Repair the template, commissioning rule or service dependency behind recurring failures. | Action, owner, affected applications and retest |
 
-Use the [Inclusive Product Design Principles](https://github.com/Double-FW/Inclusive-Product-Design-Principles) and [Knowledge Base](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base) to challenge avoidable burden and frame alternatives. Their authored perspectives and generated scenarios can prompt inquiry; they do not replace research with people.
+Use the [Design Thinking: good design principles (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/good-design/rams-multimodal-principles.md) and [Design Thinking: barriers and comparable experience (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/foundations/human-reality/barriers-opportunities-and-comparable-experience.md) to challenge avoidable burden and frame alternatives. Their authored perspectives and generated scenarios can prompt inquiry; they do not replace research with people.
 
 ## 3. Integrate throughout design thinking and delivery
 
@@ -62,7 +62,7 @@ The stages below are recurring activities, not a compulsory linear lifecycle. Re
 | Publish and operate | Prepare readiness evidence; verify actual destinations only within authority; monitor authorised feedback and version changes. | Release owner authorises publication; channel and service owners maintain delivery and remedy. | Readiness decision, actual publication evidence and open limitations |
 | Learn and reuse | Trace failures to shared rules, templates and dependencies; propose improvements and targeted regression checks. | Owners fund corrections, review impact and commission further research where needed. | Updated system, linked retest and review triggers |
 
-Set outcomes before choosing metrics. Use [Inclusive and Effective Design](https://github.com/Double-FW/Inclusive_and_Effective_Design) for outcome definitions, preserving identifiers where reused. Commercial opportunity can inform prioritisation; audience size and expected revenue do not justify leaving people excluded.
+Set outcomes before choosing metrics. Use [Design Thinking: service outcomes (IDSO) (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/outcomes-and-evidence/outcome-framework/service-outcomes.md) for outcome definitions, preserving identifiers where reused. Commercial opportunity can inform prioritisation; audience size and expected revenue do not justify leaving people excluded.
 
 ## 4. Put controls where work already happens
 
