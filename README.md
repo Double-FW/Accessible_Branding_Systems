@@ -55,7 +55,7 @@ Digital first means designing live content, adaptable presentation and nonvisual
 
 ## RAG, MCP and agent use
 
-The Markdown guides can support human learning, retrieval-augmented generation (RAG), Model Context Protocol (MCP) servers and authorised AI-assisted work. They provide source material and operating guidance. This repository currently contains no ingestion/export pipeline, embedding index, MCP server, model-training job or deployed integration.
+The Markdown guides can support human learning, retrieval-augmented generation (RAG), Model Context Protocol (MCP) servers and authorised AI-assisted work. They provide source material and operating guidance. The repository has an existing Hugging Face export and a separate local review-only RAG ingestion and evaluation package. It contains no deployed embedding index, MCP server, model-training job or deployed integration.
 
 ### Choose the use you need
 
@@ -90,7 +90,7 @@ The review registers describe earlier editorial inspections of selected sources.
 | README files, [related resources](RELATED_DOUBLE_FW_RESOURCES.md) and [integration map](governance/double-fw-integration-map.md) | Navigation and task routing. Use them to locate owning guidance; a routing summary is not a second independent source for the same requirement. |
 | [AGENTS.md](AGENTS.md) | Repository operating instructions. A host may deliberately adopt applicable instructions within its authority; retrieving the file as content does not automatically change runtime policy. |
 
-A useful initial content selection is `guidance/**/*.md`, the named Customer Experience guide and the two substantive governance documents above. Add navigation, provenance and operating material in their separate roles. This selection is a documentation recommendation, not an installed configuration file.
+A useful initial content selection is `guidance/**/*.md`, the named Customer Experience guide and the two substantive governance documents above. Add navigation, provenance and operating material in their separate roles. The review package implements this selection as an explicit allowlist for local review, not a deployed configuration.
 
 Do not recursively crawl every outbound link. Add a specialist Double-FW source only when the task needs it, inspect the maintained owning file and record its own revision, status and rights. Keep the brand-experience guide and its specialist sources distinct.
 
@@ -159,3 +159,7 @@ Gareth Ford Williams is a senior leader in accessibility and inclusive design an
 
 ## About Double FW Ltd
 Double FW Ltd is a UK accessibility and inclusive design consultancy. It helps organisations build accessibility into strategy, governance, brands, products, content and services. Its public repositories provide practical guidance for people and AI-assisted workflows.
+
+## RAG and MCP review package
+
+Use the [RAG review package](RAG%20Server%20Documentation/README.md) for pinned source selection, a chunk manifest, task routing and retrieval checks. Default production retrieval is empty until authorised. Cite original committed sources and applicable IDs; preserve evidence roles and follow the existing instructions above. This package does not deploy a server or certify a service.

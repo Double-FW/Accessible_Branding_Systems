@@ -1,0 +1,996 @@
+{
+  "chunker_version": "0.5.0",
+  "schema_version": "1.1.0",
+  "default_retrieval": false,
+  "review_only": true,
+  "source_repository": "Double-FW/Accessible_Branding_Systems",
+  "source_revision": "430083728e3c4e473720b8e88d0d5003bdcb87bf",
+  "repository_licence_blob": "3149d6917c830929b7a4b29366a0ab796207731c",
+  "parameters": {
+    "min_chars": 400,
+    "max_chars": 3200
+  },
+  "authority_note": "Chunks are advisory knowledge. They are not law, standards, adopted policy or approval; surface status and approval_status with any answer.",
+  "corroboration_note": "Index these chunks or the original pinned sources, never both as independent evidence.",
+  "chunk_count": 236,
+  "source_count": 26,
+  "char_count": {
+    "min": 27,
+    "median": 912,
+    "max": 3169
+  },
+  "chunks_below_min": 28,
+  "chunks_above_max": 0,
+  "sources_without_frontmatter": 0,
+  "frontmatter_keys_seen": [
+    "date",
+    "guide_id",
+    "language",
+    "method_status",
+    "related_resource_policy",
+    "source_ids",
+    "status",
+    "title",
+    "version"
+  ],
+  "frontmatter_keys_carried_verbatim_only": [
+    "date",
+    "guide_id",
+    "method_status",
+    "related_resource_policy",
+    "source_ids",
+    "version"
+  ],
+  "routing_rows": 13,
+  "routing_unresolved": 0,
+  "per_source": [
+    {
+      "source_id": "ABS-S001",
+      "path": "customer-experience/01-brand-values-through-customer-journeys.md",
+      "chunks": 13,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "licence",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "Brand values through customer journeys",
+        "status": "proposed_guidance_for_review",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Brand values through customer journeys",
+          "guide_id": "ABS-CX01",
+          "version": "0.1.0",
+          "date": "2026-12-14",
+          "language": "en-GB",
+          "status": "proposed_guidance_for_review",
+          "method_status": "Source-grounded editorial synthesis; examples and checks are untested planning material"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S002",
+      "path": "governance/inclusive-brand-and-communications-governance.md",
+      "chunks": 12,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "licence",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "Inclusive brand, marketing and communications governance",
+        "status": "proposed_for_local_adoption",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Inclusive brand, marketing and communications governance",
+          "version": "1.0.0",
+          "date": "2026-12-14",
+          "language": "en-GB",
+          "status": "proposed_for_local_adoption",
+          "method_status": "Editorial synthesis; no participant study or implemented workflow"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S003",
+      "path": "governance/reusable-records.md",
+      "chunks": 5,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "approval_status",
+        "licence",
+        "document_type"
+      ],
+      "metadata": {
+        "title": "Reusable brand and communications decision records",
+        "status": "blank_templates_for_local_adoption",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "en-GB",
+        "status_source_key": "status",
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Reusable brand and communications decision records",
+          "version": "1.0.0",
+          "date": "2026-12-14",
+          "language": "en-GB",
+          "status": "blank_templates_for_local_adoption"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S004",
+      "path": "guidance/01-foundations/brand-experience.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Brand experience foundations",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Brand experience foundations",
+          "guide_id": "ABS-FND",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S01",
+            "S02"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S005",
+      "path": "guidance/02-typography/digital-typesetting.md",
+      "chunks": 10,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Typography: digital setting and adaptation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Typography: digital setting and adaptation",
+          "guide_id": "ABS-TSET",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S01",
+            "S03",
+            "G11"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S006",
+      "path": "guidance/02-typography/evaluation.md",
+      "chunks": 6,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Typography: evaluation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Typography: evaluation",
+          "guide_id": "ABS-TEV",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S03",
+            "S05"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S007",
+      "path": "guidance/02-typography/languages-and-scripts.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Typography: languages and writing systems",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Typography: languages and writing systems",
+          "guide_id": "ABS-LNG",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S03",
+            "S04"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S008",
+      "path": "guidance/02-typography/selection-and-expression.md",
+      "chunks": 10,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Typography: selection and brand expression",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Typography: selection and brand expression",
+          "guide_id": "ABS-TSEL",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S01",
+            "S03",
+            "S05",
+            "G11"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S009",
+      "path": "guidance/03-colour/evaluation.md",
+      "chunks": 6,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Colour: evaluation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Colour: evaluation",
+          "guide_id": "ABS-CEV",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S01",
+            "G03",
+            "G09"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S010",
+      "path": "guidance/03-colour/palette-and-meaning.md",
+      "chunks": 10,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Colour: palette, contrast and meaning",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Colour: palette, contrast and meaning",
+          "guide_id": "ABS-COL",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S01",
+            "G03"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S011",
+      "path": "guidance/03-colour/themes-and-forced-colours.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Colour: themes and user overrides",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Colour: themes and user overrides",
+          "guide_id": "ABS-THM",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S01",
+            "G09"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S012",
+      "path": "guidance/04-identity/logos-icons-and-shape.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Logos, icons and shape equities",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Logos, icons and shape equities",
+          "guide_id": "ABS-IDN",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S01",
+            "G01",
+            "G07"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S013",
+      "path": "guidance/05-imagery/photography-and-representation.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Photography and representation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Photography and representation",
+          "guide_id": "ABS-IMG",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S01",
+            "S02",
+            "S10"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S014",
+      "path": "guidance/06-text-alternatives/complex-content-and-publishing.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Text alternatives: complex content and publishing",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Text alternatives: complex content and publishing",
+          "guide_id": "ABS-ALC",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S01",
+            "S08",
+            "G10"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S015",
+      "path": "guidance/06-text-alternatives/decision-process.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Text alternatives: purpose and decision process",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Text alternatives: purpose and decision process",
+          "guide_id": "ABS-ALD",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S01",
+            "S06",
+            "S09",
+            "S11",
+            "G01"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S016",
+      "path": "guidance/06-text-alternatives/people-and-representation.md",
+      "chunks": 8,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Text alternatives: people and representation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Text alternatives: people and representation",
+          "guide_id": "ABS-ALP",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S01",
+            "S10"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S017",
+      "path": "guidance/06-text-alternatives/writing-and-examples.md",
+      "chunks": 10,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Text alternatives: writing and brand meaning",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Text alternatives: writing and brand meaning",
+          "guide_id": "ABS-ALW",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S01",
+            "S06",
+            "S07",
+            "G01",
+            "G10"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S018",
+      "path": "guidance/07-language/voice-tone-and-comprehension.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Verbal identity: voice, tone and comprehension",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Verbal identity: voice, tone and comprehension",
+          "guide_id": "ABS-VOI",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S01",
+            "S02"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S019",
+      "path": "guidance/08-layout-and-interaction/actions-dialogs-and-feedback.md",
+      "chunks": 9,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Actions, dialogs and feedback",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Actions, dialogs and feedback",
+          "guide_id": "ABS-ACT",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S01",
+            "G02",
+            "G04"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S020",
+      "path": "guidance/08-layout-and-interaction/layout.md",
+      "chunks": 8,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Composition, hierarchy and orientation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Composition, hierarchy and orientation",
+          "guide_id": "ABS-LAY",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S01",
+            "G06"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S021",
+      "path": "guidance/09-motion-sound-and-video/motion-and-audio.md",
+      "chunks": 8,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Motion and audio identity",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Motion and audio identity",
+          "guide_id": "ABS-MOT",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S01",
+            "G08"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S022",
+      "path": "guidance/09-motion-sound-and-video/video-and-captions.md",
+      "chunks": 10,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Video, captions and screen graphics",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Video, captions and screen graphics",
+          "guide_id": "ABS-VID",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S01",
+            "G05"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S023",
+      "path": "guidance/10-customer-experience/journeys-and-campaigns.md",
+      "chunks": 8,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Customer journeys and brand applications",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Customer journeys and brand applications",
+          "guide_id": "ABS-CXJ",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S01",
+            "S02"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S024",
+      "path": "guidance/11-implementation/tokens-assets-and-handover.md",
+      "chunks": 11,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Tokens, assets and implementation",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Tokens, assets and implementation",
+          "guide_id": "ABS-IMP",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S01",
+            "S02"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S025",
+      "path": "guidance/12-evaluation/data-ethics-and-change.md",
+      "chunks": 10,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Data ethics and continuous improvement",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Data ethics and continuous improvement",
+          "guide_id": "ABS-ETH",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S01",
+            "S02"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    },
+    {
+      "source_id": "ABS-S026",
+      "path": "guidance/12-evaluation/research-and-measurement.md",
+      "chunks": 10,
+      "frontmatter_present": true,
+      "metadata_gaps": [
+        "status",
+        "approval_status",
+        "licence",
+        "document_type",
+        "language"
+      ],
+      "metadata": {
+        "title": "Research and measurement",
+        "status": "unknown",
+        "approval_status": "unknown",
+        "licence": "unknown",
+        "repository_licence": "MIT License (repository LICENSE)",
+        "document_type": "unknown",
+        "language": "unknown",
+        "status_source_key": null,
+        "licence_source_key": null,
+        "declared_metadata": {
+          "title": "Research and measurement",
+          "guide_id": "ABS-EVM",
+          "version": "0.2.0",
+          "date": "2026-11-01",
+          "source_ids": [
+            "S01",
+            "S02",
+            "S05"
+          ],
+          "method_status": "Source-constrained editorial synthesis; proposed procedures, not completed research",
+          "related_resource_policy": "Use only the approved connections in RELATED_DOUBLE_FW_RESOURCES.md"
+        }
+      }
+    }
+  ],
+  "shards": [
+    {
+      "path": "chunks-001.jsonl.gz",
+      "decoded_sha256": "9c34d61fd04e8a1da4dfc018f5273f9dbf01eee51e9624b3f0116043d89e6882",
+      "bytes": 746557,
+      "records": 196
+    },
+    {
+      "path": "chunks-002.jsonl.gz",
+      "decoded_sha256": "d7b3b99b41d91b28d37a90aa6f40945a2eab3ea80113b20ca2ab311326b87b9e",
+      "bytes": 143693,
+      "records": 40
+    }
+  ],
+  "corpus_sha256": "8034140947d6100e58d48078e164b65431ea0b44639129a1265b501ed8977b25"
+}

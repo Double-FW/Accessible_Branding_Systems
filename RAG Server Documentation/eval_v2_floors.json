@@ -1,0 +1,20 @@
+{
+  "bm25": {
+    "hit@5": 0.607143,
+    "recall@5": 0.607143,
+    "complete@5": 0.607143,
+    "mrr": 0.409269
+  },
+  "fielded_lexical": {
+    "hit@5": 0.821429,
+    "recall@5": 0.821429,
+    "complete@5": 0.821429,
+    "mrr": 0.65119
+  },
+  "lexical_fusion": {
+    "hit@5": 0.75,
+    "recall@5": 0.75,
+    "complete@5": 0.75,
+    "mrr": 0.545975
+  }
+}

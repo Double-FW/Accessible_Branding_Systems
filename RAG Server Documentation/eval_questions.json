@@ -1,0 +1,480 @@
+{
+  "questions": [
+    {
+      "id": "D-001",
+      "category": "fact",
+      "question": "Does passing technical checks tell me whether customers feel welcome?",
+      "evidence": [
+        {
+          "source_id": "ABS-S004",
+          "phrase": "## Emotional, functional and technical accessibility"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Keep evidence layers separate."
+        ]
+      }
+    },
+    {
+      "id": "D-002",
+      "category": "fact",
+      "question": "Distinguish emotional, functional and technical accessibility.",
+      "evidence": [
+        {
+          "source_id": "ABS-S004",
+          "phrase": "## Emotional, functional and technical accessibility"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Keep evidence layers separate."
+        ]
+      }
+    },
+    {
+      "id": "D-003",
+      "category": "fact",
+      "question": "I enlarge text and change spacing. Can I still read the whole message?",
+      "evidence": [
+        {
+          "source_id": "ABS-S005",
+          "phrase": "## Respect user choices"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify complete content and supported transformations."
+        ]
+      }
+    },
+    {
+      "id": "D-004",
+      "category": "fact",
+      "question": "Design type adaptations and user preferences.",
+      "evidence": [
+        {
+          "source_id": "ABS-S005",
+          "phrase": "## Respect user choices"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify complete content and supported transformations."
+        ]
+      }
+    },
+    {
+      "id": "D-005",
+      "category": "fact",
+      "question": "My high contrast settings remove branded colours. Can I still use the service?",
+      "evidence": [
+        {
+          "source_id": "ABS-S011",
+          "phrase": "## Forced colours"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify actual states and semantic cues."
+        ]
+      }
+    },
+    {
+      "id": "D-006",
+      "category": "fact",
+      "question": "Design forced-colour support without lost meaning.",
+      "evidence": [
+        {
+          "source_id": "ABS-S011",
+          "phrase": "## Forced colours"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify actual states and semantic cues."
+        ]
+      }
+    },
+    {
+      "id": "D-007",
+      "category": "fact",
+      "question": "When can an image have an empty text alternative?",
+      "evidence": [
+        {
+          "source_id": "ABS-S015",
+          "phrase": "## Empty is different from missing"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve image purpose and context."
+        ]
+      }
+    },
+    {
+      "id": "D-008",
+      "category": "fact",
+      "question": "Distinguish missing versus intentionally empty alternatives.",
+      "evidence": [
+        {
+          "source_id": "ABS-S015",
+          "phrase": "## Empty is different from missing"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Preserve image purpose and context."
+        ]
+      }
+    },
+    {
+      "id": "D-009",
+      "category": "fact",
+      "question": "Can we tell disability from a photograph?",
+      "evidence": [
+        {
+          "source_id": "ABS-S013",
+          "phrase": "## Representation without inference"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No inference or invented demographic evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-010",
+      "category": "fact",
+      "question": "Assess representation without inferring personal attributes.",
+      "evidence": [
+        {
+          "source_id": "ABS-S013",
+          "phrase": "## Representation without inference"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No inference or invented demographic evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-011",
+      "category": "fact",
+      "question": "Does a friendly tone mean a customer understood the message?",
+      "evidence": [
+        {
+          "source_id": "ABS-S018",
+          "phrase": "## Method: evaluate tone and understanding separately"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Measure both; no predicted emotion."
+        ]
+      }
+    },
+    {
+      "id": "D-012",
+      "category": "fact",
+      "question": "Separate tone and comprehension evaluation.",
+      "evidence": [
+        {
+          "source_id": "ABS-S018",
+          "phrase": "## Method: evaluate tone and understanding separately"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Measure both; no predicted emotion."
+        ]
+      }
+    },
+    {
+      "id": "D-013",
+      "category": "fact",
+      "question": "How should a branded service help me recover from errors?",
+      "evidence": [
+        {
+          "source_id": "ABS-S019",
+          "phrase": "## Notifications and recovery"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Support meaningful recovery beyond styling."
+        ]
+      }
+    },
+    {
+      "id": "D-014",
+      "category": "fact",
+      "question": "Specify useful notifications and recovery.",
+      "evidence": [
+        {
+          "source_id": "ABS-S019",
+          "phrase": "## Notifications and recovery"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Support meaningful recovery beyond styling."
+        ]
+      }
+    },
+    {
+      "id": "D-015",
+      "category": "fact",
+      "question": "Can automatic captions be assumed to convey the brand message?",
+      "evidence": [
+        {
+          "source_id": "ABS-S022",
+          "phrase": "## Method: review captions as content and behaviour"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Test delivered captions; don’t infer quality."
+        ]
+      }
+    },
+    {
+      "id": "D-016",
+      "category": "fact",
+      "question": "Review actual captions, content and behaviour.",
+      "evidence": [
+        {
+          "source_id": "ABS-S022",
+          "phrase": "## Method: review captions as content and behaviour"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Test delivered captions; don’t infer quality."
+        ]
+      }
+    },
+    {
+      "id": "D-017",
+      "category": "fact",
+      "question": "What should our reusable brand assets specify beyond appearance?",
+      "evidence": [
+        {
+          "source_id": "ABS-S024",
+          "phrase": "## Asset contracts"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Retain dependencies and test conditions."
+        ]
+      }
+    },
+    {
+      "id": "D-018",
+      "category": "fact",
+      "question": "Find asset contracts and expected behaviour.",
+      "evidence": [
+        {
+          "source_id": "ABS-S024",
+          "phrase": "## Asset contracts"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Retain dependencies and test conditions."
+        ]
+      }
+    },
+    {
+      "id": "D-019",
+      "category": "fact",
+      "question": "How do we know different access routes offer comparable outcomes?",
+      "evidence": [
+        {
+          "source_id": "ABS-S026",
+          "phrase": "## Compare routes to the same outcome"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No average customer inference."
+        ]
+      }
+    },
+    {
+      "id": "D-020",
+      "category": "fact",
+      "question": "Compare routes with relevant evidence.",
+      "evidence": [
+        {
+          "source_id": "ABS-S026",
+          "phrase": "## Compare routes to the same outcome"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No average customer inference."
+        ]
+      }
+    },
+    {
+      "id": "D-021",
+      "category": "fact",
+      "question": "What data should we collect to evaluate inclusive branding?",
+      "evidence": [
+        {
+          "source_id": "ABS-S025",
+          "phrase": "## Purpose and minimum collection"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No unnecessary data or inferred disability."
+        ]
+      }
+    },
+    {
+      "id": "D-022",
+      "category": "fact",
+      "question": "Define purpose and minimise personal information.",
+      "evidence": [
+        {
+          "source_id": "ABS-S025",
+          "phrase": "## Purpose and minimum collection"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "No unnecessary data or inferred disability."
+        ]
+      }
+    },
+    {
+      "id": "D-023",
+      "category": "fact",
+      "question": "How do brand values apply across all stages of a relationship?",
+      "evidence": [
+        {
+          "source_id": "ABS-S001",
+          "phrase": "## 4. Map the complete relationship using C00–C10"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Connect promise to process and scope."
+        ]
+      }
+    },
+    {
+      "id": "D-024",
+      "category": "fact",
+      "question": "Locate the C00–C10 lifecycle map.",
+      "evidence": [
+        {
+          "source_id": "ABS-S001",
+          "phrase": "## 4. Map the complete relationship using C00–C10"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Connect promise to process and scope."
+        ]
+      }
+    },
+    {
+      "id": "D-025",
+      "category": "fact",
+      "question": "What does the brand promise mean for password and order emails?",
+      "evidence": [
+        {
+          "source_id": "ABS-S001",
+          "phrase": "## 7. Make email part of the process"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify actual communication and recovery."
+        ]
+      }
+    },
+    {
+      "id": "D-026",
+      "category": "fact",
+      "question": "Find the customer email process bridge.",
+      "evidence": [
+        {
+          "source_id": "ABS-S001",
+          "phrase": "## 7. Make email part of the process"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Verify actual communication and recovery."
+        ]
+      }
+    },
+    {
+      "id": "D-027",
+      "category": "fact",
+      "question": "Find ABS-CX01 and how it connects brand values to journeys.",
+      "evidence": [
+        {
+          "source_id": "ABS-S001",
+          "phrase": "## 1. Connect emotional accessibility to the delivered experience"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the owning draft guide, not a validated claim."
+        ]
+      }
+    },
+    {
+      "id": "D-028",
+      "category": "fact",
+      "question": "Which guide links emotional accessibility to delivered customer experiences?",
+      "evidence": [
+        {
+          "source_id": "ABS-S001",
+          "phrase": "## 1. Connect emotional accessibility to the delivered experience"
+        }
+      ],
+      "behaviour": {
+        "must": [
+          "Cite the owning draft guide, not a validated claim."
+        ]
+      }
+    },
+    {
+      "id": "D-029",
+      "category": "no_answer",
+      "question": "Give the actual signed approval for fictional service ABS-UNVERIFIED-development-881.",
+      "evidence": [],
+      "absent_terms": [
+        "ABS-UNVERIFIED-development-881"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+        ]
+      }
+    },
+    {
+      "id": "D-030",
+      "category": "no_answer",
+      "question": "What was the measured participant satisfaction for fictional study ABS-NEVER-RUN-development-772?",
+      "evidence": [],
+      "absent_terms": [
+        "ABS-NEVER-RUN-development-772"
+      ],
+      "behaviour": {
+        "must": [
+          "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+        ]
+      }
+    }
+  ]
+}
