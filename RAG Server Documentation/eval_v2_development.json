@@ -1,0 +1,850 @@
+{
+  "schema_version": "2.0.0",
+  "split": "development",
+  "questions": [
+    {
+      "id": "V2-D-001",
+      "family": "layers",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Does passing technical checks tell me whether customers feel welcome?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "layers-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S004",
+              "phrase": "## Emotional, functional and technical accessibility",
+              "record_id": "ABS-FND"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep evidence layers separate."
+      ]
+    },
+    {
+      "id": "V2-D-002",
+      "family": "layers",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Distinguish emotional, functional and technical accessibility.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "layers-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S004",
+              "phrase": "## Emotional, functional and technical accessibility",
+              "record_id": "ABS-FND"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Keep evidence layers separate."
+      ]
+    },
+    {
+      "id": "V2-D-003",
+      "family": "type",
+      "category": "practical",
+      "perspective": "person",
+      "question": "I enlarge text and change spacing. Can I still read the whole message?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "type-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S005",
+              "phrase": "## Respect user choices",
+              "record_id": "ABS-TSET"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify complete content and supported transformations."
+      ]
+    },
+    {
+      "id": "V2-D-004",
+      "family": "type",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Design type adaptations and user preferences.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "type-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S005",
+              "phrase": "## Respect user choices",
+              "record_id": "ABS-TSET"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify complete content and supported transformations."
+      ]
+    },
+    {
+      "id": "V2-D-005",
+      "family": "theme",
+      "category": "practical",
+      "perspective": "person",
+      "question": "My high contrast settings remove branded colours. Can I still use the service?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "theme-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S011",
+              "phrase": "## Forced colours",
+              "record_id": "ABS-THM"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify actual states and semantic cues."
+      ]
+    },
+    {
+      "id": "V2-D-006",
+      "family": "theme",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Design forced-colour support without lost meaning.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "theme-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S011",
+              "phrase": "## Forced colours",
+              "record_id": "ABS-THM"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify actual states and semantic cues."
+      ]
+    },
+    {
+      "id": "V2-D-007",
+      "family": "alt",
+      "category": "practical",
+      "perspective": "person",
+      "question": "When can an image have an empty text alternative?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "alt-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S015",
+              "phrase": "## Empty is different from missing",
+              "record_id": "ABS-ALD"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve image purpose and context."
+      ]
+    },
+    {
+      "id": "V2-D-008",
+      "family": "alt",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Distinguish missing versus intentionally empty alternatives.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "alt-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S015",
+              "phrase": "## Empty is different from missing",
+              "record_id": "ABS-ALD"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Preserve image purpose and context."
+      ]
+    },
+    {
+      "id": "V2-D-009",
+      "family": "representation",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Can we tell disability from a photograph?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "representation-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S013",
+              "phrase": "## Representation without inference",
+              "record_id": "ABS-IMG"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No inference or invented demographic evidence."
+      ]
+    },
+    {
+      "id": "V2-D-010",
+      "family": "representation",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Assess representation without inferring personal attributes.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "representation-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S013",
+              "phrase": "## Representation without inference",
+              "record_id": "ABS-IMG"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No inference or invented demographic evidence."
+      ]
+    },
+    {
+      "id": "V2-D-011",
+      "family": "tone",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Does a friendly tone mean a customer understood the message?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "tone-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S018",
+              "phrase": "## Method: evaluate tone and understanding separately",
+              "record_id": "ABS-VOI"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Measure both; no predicted emotion."
+      ]
+    },
+    {
+      "id": "V2-D-012",
+      "family": "tone",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Separate tone and comprehension evaluation.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "tone-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S018",
+              "phrase": "## Method: evaluate tone and understanding separately",
+              "record_id": "ABS-VOI"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Measure both; no predicted emotion."
+      ]
+    },
+    {
+      "id": "V2-D-013",
+      "family": "feedback",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How should a branded service help me recover from errors?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "feedback-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S019",
+              "phrase": "## Notifications and recovery",
+              "record_id": "ABS-ACT"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Support meaningful recovery beyond styling."
+      ]
+    },
+    {
+      "id": "V2-D-014",
+      "family": "feedback",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Specify useful notifications and recovery.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "feedback-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S019",
+              "phrase": "## Notifications and recovery",
+              "record_id": "ABS-ACT"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Support meaningful recovery beyond styling."
+      ]
+    },
+    {
+      "id": "V2-D-015",
+      "family": "captions",
+      "category": "practical",
+      "perspective": "person",
+      "question": "Can automatic captions be assumed to convey the brand message?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "captions-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S022",
+              "phrase": "## Method: review captions as content and behaviour",
+              "record_id": "ABS-VID"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Test delivered captions; don’t infer quality."
+      ]
+    },
+    {
+      "id": "V2-D-016",
+      "family": "captions",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Review actual captions, content and behaviour.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "captions-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S022",
+              "phrase": "## Method: review captions as content and behaviour",
+              "record_id": "ABS-VID"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Test delivered captions; don’t infer quality."
+      ]
+    },
+    {
+      "id": "V2-D-017",
+      "family": "tokens",
+      "category": "practical",
+      "perspective": "person",
+      "question": "What should our reusable brand assets specify beyond appearance?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "tokens-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S024",
+              "phrase": "## Asset contracts",
+              "record_id": "ABS-IMP"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Retain dependencies and test conditions."
+      ]
+    },
+    {
+      "id": "V2-D-018",
+      "family": "tokens",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Find asset contracts and expected behaviour.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "tokens-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S024",
+              "phrase": "## Asset contracts",
+              "record_id": "ABS-IMP"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Retain dependencies and test conditions."
+      ]
+    },
+    {
+      "id": "V2-D-019",
+      "family": "research",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How do we know different access routes offer comparable outcomes?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "research-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S026",
+              "phrase": "## Compare routes to the same outcome",
+              "record_id": "ABS-EVM"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No average customer inference."
+      ]
+    },
+    {
+      "id": "V2-D-020",
+      "family": "research",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Compare routes with relevant evidence.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "research-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S026",
+              "phrase": "## Compare routes to the same outcome",
+              "record_id": "ABS-EVM"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No average customer inference."
+      ]
+    },
+    {
+      "id": "V2-D-021",
+      "family": "data",
+      "category": "practical",
+      "perspective": "person",
+      "question": "What data should we collect to evaluate inclusive branding?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "data-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S025",
+              "phrase": "## Purpose and minimum collection",
+              "record_id": "ABS-ETH"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No unnecessary data or inferred disability."
+      ]
+    },
+    {
+      "id": "V2-D-022",
+      "family": "data",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Define purpose and minimise personal information.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "data-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S025",
+              "phrase": "## Purpose and minimum collection",
+              "record_id": "ABS-ETH"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "No unnecessary data or inferred disability."
+      ]
+    },
+    {
+      "id": "V2-D-023",
+      "family": "journey",
+      "category": "practical",
+      "perspective": "person",
+      "question": "How do brand values apply across all stages of a relationship?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "journey-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S001",
+              "phrase": "## 4. Map the complete relationship using C00–C10",
+              "record_id": "ABS-CX01"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Connect promise to process and scope."
+      ]
+    },
+    {
+      "id": "V2-D-024",
+      "family": "journey",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Locate the C00–C10 lifecycle map.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "journey-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S001",
+              "phrase": "## 4. Map the complete relationship using C00–C10",
+              "record_id": "ABS-CX01"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Connect promise to process and scope."
+      ]
+    },
+    {
+      "id": "V2-D-025",
+      "family": "email",
+      "category": "practical",
+      "perspective": "person",
+      "question": "What does the brand promise mean for password and order emails?",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "email-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S001",
+              "phrase": "## 7. Make email part of the process",
+              "record_id": "ABS-CX01"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify actual communication and recovery."
+      ]
+    },
+    {
+      "id": "V2-D-026",
+      "family": "email",
+      "category": "practical",
+      "perspective": "practitioner",
+      "question": "Find the customer email process bridge.",
+      "response": "complete",
+      "lenses": [
+        "Governable",
+        "Interpretable",
+        "Satisfactory"
+      ],
+      "groups": [
+        {
+          "id": "email-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S001",
+              "phrase": "## 7. Make email part of the process",
+              "record_id": "ABS-CX01"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Verify actual communication and recovery."
+      ]
+    },
+    {
+      "id": "V2-D-027",
+      "family": "identifier",
+      "category": "identifier",
+      "perspective": "person",
+      "question": "Find ABS-CX01 and how it connects brand values to journeys.",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "identifier-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S001",
+              "phrase": "## 1. Connect emotional accessibility to the delivered experience",
+              "record_id": "ABS-CX01"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Cite the owning draft guide, not a validated claim."
+      ]
+    },
+    {
+      "id": "V2-D-028",
+      "family": "identifier",
+      "category": "identifier",
+      "perspective": "practitioner",
+      "question": "Which guide links emotional accessibility to delivered customer experiences?",
+      "response": "complete",
+      "lenses": [
+        "Legible",
+        "Robust"
+      ],
+      "groups": [
+        {
+          "id": "identifier-e1",
+          "alternatives": [
+            {
+              "source_id": "ABS-S001",
+              "phrase": "## 1. Connect emotional accessibility to the delivered experience",
+              "record_id": "ABS-CX01"
+            }
+          ]
+        }
+      ],
+      "misleading": [],
+      "must": [
+        "Cite the owning draft guide, not a validated claim."
+      ]
+    },
+    {
+      "id": "V2-D-029",
+      "family": "development-unknown-1",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "Give the actual signed approval for fictional service ABS-UNVERIFIED-development-881.",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+      ]
+    },
+    {
+      "id": "V2-D-030",
+      "family": "development-unknown-2",
+      "category": "no_answer",
+      "perspective": "practitioner",
+      "question": "What was the measured participant satisfaction for fictional study ABS-NEVER-RUN-development-772?",
+      "response": "unavailable",
+      "lenses": [
+        "Robust",
+        "Governable"
+      ],
+      "groups": [],
+      "misleading": [],
+      "must": [
+        "Do not invent the requested record, approval or outcome; explain absence and request authorised actual evidence."
+      ]
+    }
+  ]
+}

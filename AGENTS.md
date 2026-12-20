@@ -567,3 +567,7 @@ Connected brand, marketing and communications governance to the 22 requested Dou
 ### 1.0.0 — 1 November 2026
 
 Established agent instructions covering all 23 substantive guidance files; brand-management integration; values, heritage and cultural continuity; responsible reach and engagement measurement; evidence, privacy and escalation controls; quick-start checks and reusable output formats.
+
+## RAG and MCP review package
+
+Use the [RAG review package](RAG%20Server%20Documentation/README.md) for pinned source selection, a chunk manifest, task routing and retrieval checks. Default production retrieval is empty until authorised. Cite original committed sources and applicable IDs; preserve evidence roles and follow the existing instructions above. This package does not deploy a server or certify a service.

@@ -1,0 +1,262 @@
+[
+  {
+    "task": "Foundations",
+    "start_with": [
+      {
+        "path": "guidance/01-foundations/brand-experience.md",
+        "source_id": "ABS-S004"
+      }
+    ],
+    "required_context": [
+      "brand promise",
+      "audience and context",
+      "asset and actual evidence"
+    ],
+    "limitations": "Proposed editorial guidance; no completed assessment or predicted emotion.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Typography",
+    "start_with": [
+      {
+        "path": "guidance/02-typography/digital-typesetting.md",
+        "source_id": "ABS-S005"
+      },
+      {
+        "path": "guidance/02-typography/evaluation.md",
+        "source_id": "ABS-S006"
+      },
+      {
+        "path": "guidance/02-typography/languages-and-scripts.md",
+        "source_id": "ABS-S007"
+      },
+      {
+        "path": "guidance/02-typography/selection-and-expression.md",
+        "source_id": "ABS-S008"
+      }
+    ],
+    "required_context": [
+      "brand promise",
+      "audience and context",
+      "asset and actual evidence"
+    ],
+    "limitations": "Proposed editorial guidance; no completed assessment or predicted emotion.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Colour",
+    "start_with": [
+      {
+        "path": "guidance/03-colour/evaluation.md",
+        "source_id": "ABS-S009"
+      },
+      {
+        "path": "guidance/03-colour/palette-and-meaning.md",
+        "source_id": "ABS-S010"
+      },
+      {
+        "path": "guidance/03-colour/themes-and-forced-colours.md",
+        "source_id": "ABS-S011"
+      }
+    ],
+    "required_context": [
+      "brand promise",
+      "audience and context",
+      "asset and actual evidence"
+    ],
+    "limitations": "Proposed editorial guidance; no completed assessment or predicted emotion.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Identity",
+    "start_with": [
+      {
+        "path": "guidance/04-identity/logos-icons-and-shape.md",
+        "source_id": "ABS-S012"
+      }
+    ],
+    "required_context": [
+      "brand promise",
+      "audience and context",
+      "asset and actual evidence"
+    ],
+    "limitations": "Proposed editorial guidance; no completed assessment or predicted emotion.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Imagery",
+    "start_with": [
+      {
+        "path": "guidance/05-imagery/photography-and-representation.md",
+        "source_id": "ABS-S013"
+      }
+    ],
+    "required_context": [
+      "brand promise",
+      "audience and context",
+      "asset and actual evidence"
+    ],
+    "limitations": "Proposed editorial guidance; no completed assessment or predicted emotion.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Text Alternatives",
+    "start_with": [
+      {
+        "path": "guidance/06-text-alternatives/complex-content-and-publishing.md",
+        "source_id": "ABS-S014"
+      },
+      {
+        "path": "guidance/06-text-alternatives/decision-process.md",
+        "source_id": "ABS-S015"
+      },
+      {
+        "path": "guidance/06-text-alternatives/people-and-representation.md",
+        "source_id": "ABS-S016"
+      },
+      {
+        "path": "guidance/06-text-alternatives/writing-and-examples.md",
+        "source_id": "ABS-S017"
+      }
+    ],
+    "required_context": [
+      "brand promise",
+      "audience and context",
+      "asset and actual evidence"
+    ],
+    "limitations": "Proposed editorial guidance; no completed assessment or predicted emotion.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Language",
+    "start_with": [
+      {
+        "path": "guidance/07-language/voice-tone-and-comprehension.md",
+        "source_id": "ABS-S018"
+      }
+    ],
+    "required_context": [
+      "brand promise",
+      "audience and context",
+      "asset and actual evidence"
+    ],
+    "limitations": "Proposed editorial guidance; no completed assessment or predicted emotion.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Layout And Interaction",
+    "start_with": [
+      {
+        "path": "guidance/08-layout-and-interaction/actions-dialogs-and-feedback.md",
+        "source_id": "ABS-S019"
+      },
+      {
+        "path": "guidance/08-layout-and-interaction/layout.md",
+        "source_id": "ABS-S020"
+      }
+    ],
+    "required_context": [
+      "brand promise",
+      "audience and context",
+      "asset and actual evidence"
+    ],
+    "limitations": "Proposed editorial guidance; no completed assessment or predicted emotion.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Motion Sound And Video",
+    "start_with": [
+      {
+        "path": "guidance/09-motion-sound-and-video/motion-and-audio.md",
+        "source_id": "ABS-S021"
+      },
+      {
+        "path": "guidance/09-motion-sound-and-video/video-and-captions.md",
+        "source_id": "ABS-S022"
+      }
+    ],
+    "required_context": [
+      "brand promise",
+      "audience and context",
+      "asset and actual evidence"
+    ],
+    "limitations": "Proposed editorial guidance; no completed assessment or predicted emotion.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Customer Experience",
+    "start_with": [
+      {
+        "path": "guidance/10-customer-experience/journeys-and-campaigns.md",
+        "source_id": "ABS-S023"
+      }
+    ],
+    "required_context": [
+      "brand promise",
+      "audience and context",
+      "asset and actual evidence"
+    ],
+    "limitations": "Proposed editorial guidance; no completed assessment or predicted emotion.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Implementation",
+    "start_with": [
+      {
+        "path": "guidance/11-implementation/tokens-assets-and-handover.md",
+        "source_id": "ABS-S024"
+      }
+    ],
+    "required_context": [
+      "brand promise",
+      "audience and context",
+      "asset and actual evidence"
+    ],
+    "limitations": "Proposed editorial guidance; no completed assessment or predicted emotion.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Evaluation",
+    "start_with": [
+      {
+        "path": "guidance/12-evaluation/data-ethics-and-change.md",
+        "source_id": "ABS-S025"
+      },
+      {
+        "path": "guidance/12-evaluation/research-and-measurement.md",
+        "source_id": "ABS-S026"
+      }
+    ],
+    "required_context": [
+      "brand promise",
+      "audience and context",
+      "asset and actual evidence"
+    ],
+    "limitations": "Proposed editorial guidance; no completed assessment or predicted emotion.",
+    "unresolved_paths": []
+  },
+  {
+    "task": "Brand values across the journey",
+    "start_with": [
+      {
+        "path": "customer-experience/01-brand-values-through-customer-journeys.md",
+        "source_id": "ABS-S001"
+      },
+      {
+        "path": "guidance/10-customer-experience/journeys-and-campaigns.md",
+        "source_id": "ABS-S023"
+      },
+      {
+        "path": "governance/inclusive-brand-and-communications-governance.md",
+        "source_id": "ABS-S002"
+      }
+    ],
+    "required_context": [
+      "journey stage and user goal",
+      "promise",
+      "functional and emotional evidence"
+    ],
+    "limitations": "No implied adopted controls or customer validation.",
+    "unresolved_paths": []
+  }
+]
