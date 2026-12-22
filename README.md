@@ -154,8 +154,10 @@ Keep generated question/answer pairs and fictional scenarios labelled as synthet
 
 > Use the approved Accessible Branding Systems snapshot to review our customer journey. Start with the actual brand promise and customer goal. Retrieve the relevant discipline, governance and Customer Experience passages, then identify the specialist sources needed. Propose changes to customer-facing behaviour and supporting processes. Cite the exact source files, revisions and sections; preserve draft and fictional-example labels. Keep technical findings, observable outcomes and reported feelings separate. State what needs implementation checks or research with people. Work within the authorised task; do not invent approvals, participant evidence or completed integrations.
 
-## About the author
+## About the authors
 Gareth Ford Williams is a senior leader in accessibility and inclusive design and co-founder of Double FW Ltd. His work spans accessibility, UX, technical standards, assistive technology and inclusive media. At the BBC, he led accessibility and UX work and chaired standards governance, translating research and policy into practical guidance.
+
+Michael Mathews co-founded Accessible Thinking to bridge accessibility in education and employment with the parallel AI conversation. Originally an accredited teacher, he spent over a decade at the BBC—spanning Senior Software Engineer, Senior Research Engineer in Accessibility, and BBC Academy roles—where he oversaw the Technical Accessibility Guidelines for the BBC UX&D Design System. He brings that same hands-on technical and educational depth to his training work, including teaching accessibility apprenticeships that build lasting capability within teams.
 
 ## About Double FW Ltd
 Double FW Ltd is a UK accessibility and inclusive design consultancy. It helps organisations build accessibility into strategy, governance, brands, products, content and services. Its public repositories provide practical guidance for people and AI-assisted workflows.
