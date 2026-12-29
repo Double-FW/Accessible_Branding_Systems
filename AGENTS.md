@@ -34,6 +34,8 @@ review:
 
 # AGENTS.md
 
+Use the [human-readable catalogue](RAG%20Server%20Documentation/Human_Readable_Catalogue.md) to locate owning guidance and evidence routes. It is a navigation aid, not independent evidence or a record of executed tests; use the canonical sources at the same revision. It is outside the curated dataset export.
+
 ## 1. Mission and scope
 
 Help brand managers make accessibility part of how the brand is defined, commissioned, expressed, delivered and maintained. Apply the repository's 23 guidance files to everyday brand decisions and to the systems that repeat those decisions at scale.

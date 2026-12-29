@@ -1,5 +1,7 @@
 # Accessible Branding Systems
 
+Use the [human-readable catalogue](RAG%20Server%20Documentation/Human_Readable_Catalogue.md) to locate owning guidance and evidence routes. It is a navigation aid, not independent evidence or a record of executed tests; use the canonical sources at the same revision. It is outside the curated dataset export.
+
 A digital-first guidance repository for creating brand systems that people can recognise, understand, use and trust through different ways of perceiving and interacting.
 
 **Status:** Published guidance collection covering branding disciplines, governance and Customer Experience. Documentation updated 14 December 2026. The methods remain proposed practice for review and local adoption; publication does not establish customer validation or an adopted organisational standard.
